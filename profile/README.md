@@ -21,7 +21,7 @@
 **DynamicalStudios Private Limited** is an AI systems and software studio headquartered in **Hyderabad, India**, building **local-first autonomous desktop agents, multi-model collaboration tools, and interactive human-AI interfaces**.
 
 ### Leadership & Contact
-- **Founder & CEO:** [**@Luckyonegamer**](https://github.com/Luckyonegamer) — Systems Architect & Lead Developer (`Hyderabad, India`)
+- **Founder & CEO:** [**Dynamic**](https://github.com/Luckyonegamer) — Systems Architect & Lead Developer (`Hyderabad, India`)
 - **Organization Home:** [github.com/DynamicalStudios-Pvt-Ltd](https://github.com/DynamicalStudios-Pvt-Ltd)
 - **Community & Support:** [GitHub Discussions](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/discussions) · [Bug Reports](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/issues/new?template=bug_report.yml) · [Feature Requests](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/issues/new?template=feature_request.yml)
 
