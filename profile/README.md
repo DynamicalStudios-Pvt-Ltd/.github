@@ -68,7 +68,7 @@ flowchart LR
 
 - 📘 [**User Guide & FAQ**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/blob/main/docs/USER_GUIDE.md)
 - 🏗 [**Technical Architecture & API Reference**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/blob/main/docs/ARCHITECTURE.md)
-- 📝 [**Changelog (`v1.1.0`)**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/blob/main/CHANGELOG.md)
+- 📝 [**Changelog (`v1.2.0`)**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/blob/main/CHANGELOG.md)
 - 🔒 [**Security & Vulnerability Policy**](https://github.com/DynamicalStudios-Pvt-Ltd/.github/blob/main/SECURITY.md)
 - 🤝 [**Contributing Guidelines**](https://github.com/DynamicalStudios-Pvt-Ltd/.github/blob/main/CONTRIBUTING.md)
 - 📜 [**Code of Conduct**](https://github.com/DynamicalStudios-Pvt-Ltd/.github/blob/main/CODE_OF_CONDUCT.md)
