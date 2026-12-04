@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/DynamicalStudios-Pvt-Ltd/.github/main/assets/banner.svg" alt="DynamicalStudios Private Limited Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/DynamicalStudios-Pvt-Ltd/.github/main/assets/banner.svg?v=og2" alt="DynamicalStudios Private Limited Banner" width="100%" />
 </div>
 
 <br/>
