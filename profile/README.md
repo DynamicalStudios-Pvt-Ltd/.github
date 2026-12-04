@@ -18,7 +18,7 @@
 
 ## 🏢 About DynamicalStudios Private Limited
 
-**DynamicalStudios Private Limited** is an AI systems and software studio headquartered in **Hyderabad, India**, building **local-first autonomous desktop agents, extensible multi-model orchestration systems, and interactive 3D human-AI companions**.
+**DynamicalStudios Private Limited** is an AI systems and software studio headquartered in **Hyderabad, India**, building **local-first autonomous desktop Bridge Agents, extensible multi-model orchestration systems, and interactive 3D human-AI companions**.
 
 ### Leadership & Contact
 - **Founder & CEO:** [**Dynamic**](https://github.com/Luckyonegamer) — Systems Architect & Lead Developer (`Hyderabad, India`)
@@ -31,10 +31,10 @@
 
 | Pillar | How We Build It |
 | --- | --- |
-| **1. Hybrid Zero-Lock-In Brains** | Run free persistent **WebView2 / Chrome** AI sessions (**Gemini, ChatGPT, Claude, Grok, DeepSeek, Perplexity, Copilot, Le Chat, Qwen, or any Custom URL**), offline **Ollama**, or **OpenAI / Gemini / Anthropic** REST APIs side by side. |
+| **1. Hybrid Independent Brains** | Run free **WebView2 / per-tab Chrome** AI sessions (**Gemini, ChatGPT, Claude, Grok, DeepSeek, Perplexity, Copilot, Le Chat, Qwen, or Custom URL**), offline **Ollama**, and **OpenAI / Gemini / Anthropic** REST APIs independently for Brain 1 & Brain 2. |
 | **2. Open Extensibility (`MCP` + `Plugins`)** | Native **Model Context Protocol (MCP)** stdio/HTTP JSON-RPC 2.0 client + drop-in **`plugins/*.py` SDK** + 1-click JSON **Community Routine Marketplace**. |
 | **3. True Background & Self-Healing OS Engine** | Win32 **`CreateDesktopW`** isolated hidden desktops, **UIA Tree First** queries, `ImageChops` cropped screen diffs, offline **WinRT OCR** fallback, and **SQLite (`hina_selectors.db`)** self-healing selector memory. |
-| **4. Adaptive 3D Companion Experience** | Bundled offline `Three.js` + `@pixiv/three-vrm` **Hina** with 8+ expressions, Hermes-style preference learning, custom prompts, Desktop Companion mode, and as-is **`.vrm` / `.glb` / `.gltf`** avatar support. |
+| **4. Clean AI Bridge UI & 3D Companion** | Collapsible dark AI workspace sidebar with persistent **`Chats & History`**, Hermes-style preference learning, custom prompts, Desktop Companion mode, and **`.vrm` / `.glb` / `.gltf`** avatar support as-is. |
 
 ---
 
@@ -43,11 +43,11 @@
 [**⬇️ Download `HINA.exe` (Windows 10/11)**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/releases/latest) · [**📝 Release Notes (`v2.0.0`)**](https://github.com/DynamicalStudios-Pvt-Ltd/HINA/releases/tag/v2.0.0)
 
 ### What Makes HINA v2.0 Stand Out
-- **Ecosystem Multipliers:** Connect **MCP servers** (GitHub, filesystem, Postgres, Slack), drop custom Python tools into `plugins/`, or share/import **`.json` Routine Packs** with 1-click installs inside **Routines**.
-- **Parallel Swarm & Hidden Virtual Desktop:** Spawn up to 4 concurrent tool/LLM sub-agents (`spawn_subagents`) or isolate app workflows on a hidden Windows desktop (`CreateDesktopW`) without touching your cursor or active windows.
-- **Persistent Learning & Macro Recording:** Click **`⏺ Rec`** (**Watch Me Once**) to capture a manual click workflow and convert it into an editable Routine, while SQLite + WinRT OCR repairs broken UI/DOM selectors automatically.
-- **Instant Onboarding & In-App Updates:** 30-second first-launch wizard probes Ollama/WebUI/Plugins/Phone PIN automatically, paired with a GitHub Releases self-updater and Inno Setup installer script (`installer/HINA_Setup.iss`).
-- **Dual-Brain & Anywhere Control:** Builder ↔ Reviewer loops with mid-run **Steer**, `"Hey Hina"` voice wake word, PIN-locked **Phone Remote PWA** (**Live Clickable Screen**), **Telegram Bot**, and **Android ADB**.
+- **AI Bridge Sidebar Workspace:** Collapsible left navigation (`+ New Conversation`, `AI Brains & Ollama`, `Automations & Cron`, `Routines & Macros`, `Plugins, MCP & Workers`, `Phone Remote & Bot`, persistent `Chats & History`, bottom-pinned `Settings & Persona`) paired with clickable green/amber **Brain 1 ↔ Brain 2** top bridge indicators.
+- **Ecosystem Multipliers:** Connect **MCP servers**, drop custom Python tools into `plugins/`, or share/import **`.json` Routine Packs** with 1-click installs.
+- **Parallel Swarm & Hidden Virtual Desktop:** Spawn up to 4 concurrent tool/LLM sub-agents (`spawn_subagents`) or isolate app workflows on a hidden Windows desktop (`CreateDesktopW`) without touching your main screen.
+- **Persistent Learning & Macro Recording:** Click **`⏺ Rec`** (**Watch Me Once**) to capture a workflow into an editable Routine, while SQLite + WinRT OCR repairs broken UI/DOM selectors automatically.
+- **Anywhere Control:** 30-second first-launch Onboarding Wizard, In-App GitHub Updater, `"Hey Hina"` voice wake word, PIN-locked **Phone Remote PWA** (**Live Clickable Screen**), **Telegram Bot**, and **Android ADB**.
 
 ---
 
@@ -55,13 +55,12 @@
 
 ```mermaid
 flowchart LR
-  User["User (Desktop 3D UI / Macro Recorder / Voice / Phone PWA / Telegram)"] --> Core["HINA v2.0 Core (0.0.0.0:8765 · Scheduler · Self-Updater)"]
-  Core --> WebBrains["Free Browser Brains (WebView2 / Chrome Bridge · 9+ Providers & Custom URL)"]
+  User["User (Collapsible 3D AI Sidebar / Macro Recorder / Voice / Phone PWA / Telegram)"] --> Core["HINA v2.0 Bridge Core (0.0.0.0:8765 · Sessions · Updater)"]
+  Core --> WebBrains["Independent Brain 1 & Brain 2 (WebView2 / Per-Tab Chrome · 9+ Providers & Custom URL)"]
   Core --> DirectLLM["Hybrid Direct LLM (Local Ollama + OpenAI / Gemini / Anthropic APIs)"]
   Core --> Ext["Ecosystem (MCP JSON-RPC 2.0 · plugins/*.py SDK · Routine Packs)"]
   Core --> Exec["OS & Background Engine (UIA Tree · Screen-Diff · CreateDesktopW · Parallel Subagents)"]
-  Core --> Heal["Persistent Memory (memory.json Preferences + SQLite Self-Healing Selectors)"]
-  Core --> Mobile["Chrome DOM Self-Healing & Android ADB"]
+  Core --> Heal["Persistent Memory (conversations.json + memory.json + SQLite Self-Healing Selectors)"]
 ```
 
 ---
@@ -79,9 +78,9 @@ flowchart LR
 
 ## 🗺 Studio Roadmap
 
-- [x] Standalone `HINA.exe` (`PyInstaller` + pure-black WebView2 + System Tray)
+- [x] Standalone `HINA.exe` (`PyInstaller` + collapsible pure-black AI Bridge Sidebar + Persistent Chat Sessions)
 - [x] Interactive 3D Anime Hina Companion (`Three.js` + `.vrm`/`.glb`/`.gltf` as-is + Desktop Companion)
-- [x] Built-in Multi-AI Windows + Custom Chatbot URLs + Dual-Brain Builder/Reviewer orchestration
+- [x] Independent Multi-AI Brains (`WebView2` / Per-Tab Chrome + Custom URL + Ready Brain 2 Qwen default)
 - [x] Native MCP Client, `plugins/*.py` SDK & 1-click JSON Community Routine Marketplace
 - [x] Hybrid Local Ollama + Official API (OpenAI / Gemini / Anthropic) Backend & Fast Router
 - [x] Hidden Virtual Desktop (`CreateDesktopW`), Parallel Sub-Agents & UIA Tree / Screen-Diff Targeting
